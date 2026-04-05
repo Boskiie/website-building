@@ -1,0 +1,5 @@
+node_modules/
+screenshots/working/
+temporary screenshots/
+.env
+.DS_Store
