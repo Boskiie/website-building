@@ -1,0 +1,532 @@
+- generic [active] [ref=e1]:
+  - generic [ref=e2]:
+    - navigation [ref=e3]:
+      - generic [ref=e4]:
+        - link "THE PERFECT SWING PATH BOARD" [ref=e5] [cursor=pointer]:
+          - /url: "#"
+          - generic [ref=e9]:
+            - text: THE PERFECT
+            - text: SWING PATH BOARD
+        - generic [ref=e10]:
+          - link "The Board" [ref=e11] [cursor=pointer]:
+            - /url: "#board"
+          - link "How It Works" [ref=e12] [cursor=pointer]:
+            - /url: "#how-it-works"
+          - link "The Science" [ref=e13] [cursor=pointer]:
+            - /url: "#science"
+          - link "The Pros" [ref=e14] [cursor=pointer]:
+            - /url: "#pros"
+          - link "Shop — $49.99" [ref=e15] [cursor=pointer]:
+            - /url: "#"
+    - main [ref=e16]:
+      - generic [ref=e17]:
+        - generic [ref=e19]:
+          - text: As Seen On
+          - img "Golf Channel" [ref=e20]
+        - generic [ref=e21]:
+          - heading "See the path. Shape the shot." [level=1] [ref=e22]:
+            - text: See the path.
+            - text: Shape the shot.
+          - paragraph [ref=e23]: Master draw, fade, and straight shots with the only training board built on Trackman's nine ball flight laws — designed by PGA Teaching Professional Ned Martin. Three paths. Nine flights. One board.
+          - generic [ref=e24]:
+            - link "Shop The Board — $69.99 $49.99" [ref=e25] [cursor=pointer]:
+              - /url: "#"
+              - text: Shop The Board —
+              - generic [ref=e26]: $69.99
+              - text: $49.99
+              - img [ref=e27]
+            - link "How It Works" [ref=e29] [cursor=pointer]:
+              - /url: "#how-it-works"
+              - text: How It Works
+              - img [ref=e30]
+        - generic [ref=e33]:
+          - img "The Perfect Swing Path Board — Full-swing training board with three color-coded swing path arcs" [ref=e36]
+          - generic [ref=e37]:
+            - generic [ref=e38]: $69.99
+            - generic [ref=e39]: $49.99
+      - generic [ref=e41]:
+        - paragraph [ref=e42]: As Seen On
+        - img "Golf Channel" [ref=e44]
+      - generic [ref=e47]:
+        - generic [ref=e48]:
+          - generic [ref=e50]: Trusted by Champions
+          - heading "The pros have spoken" [level=2] [ref=e51]
+          - paragraph [ref=e52]: World-class golfers trust The Perfect Swing Path Board to refine their game. Here's what they have to say.
+        - generic [ref=e54]:
+          - iframe [ref=e56]:
+            - generic [ref=f1e4]:
+              - generic:
+                - generic:
+                  - img
+              - generic:
+                - generic:
+                  - generic:
+                    - generic:
+                      - img
+                - generic:
+                  - img
+                  - generic: Playing in picture-in-picture
+              - generic:
+                - link "Link to video owner's profile" [ref=f1e12] [cursor=pointer]:
+                  - /url: https://vimeo.com/user46394791?fl=pl&fe=po
+                  - img "Link to video owner's profile" [ref=f1e13]
+                - generic [ref=f1e14]:
+                  - generic [ref=f1e15]:
+                    - link "SAWGRASS MAIN" [ref=f1e16] [cursor=pointer]:
+                      - /url: https://vimeo.com/312036122?fl=pl&fe=ti
+                    - generic [ref=f1e17]: SAWGRASS MAIN
+                  - link "Scott Wetzler" [ref=f1e18] [cursor=pointer]:
+                    - /url: https://vimeo.com/user46394791?fl=pl&fe=by
+                    - generic [ref=f1e19]: Scott Wetzler
+                - generic:
+                  - generic:
+                    - generic:
+                      - generic:
+                        - generic: Like
+                      - button "Like (this opens in a new window)" [ref=f1e20] [cursor=pointer]:
+                        - img
+                    - generic:
+                      - generic:
+                        - generic: Add to Watch Later
+                      - button "Add to Watch Later (this opens in a new window)" [ref=f1e21] [cursor=pointer]:
+                        - img
+                    - generic:
+                      - generic:
+                        - generic: Share
+                      - button "Share" [ref=f1e22] [cursor=pointer]:
+                        - img
+                - generic:
+                  - button "Play" [ref=f1e24] [cursor=pointer]:
+                    - img [ref=f1e25]
+                    - generic:
+                      - generic: Play
+                  - generic [ref=f1e28]:
+                    - generic [ref=f1e29]:
+                      - slider "Progress Bar" [ref=f1e30] [cursor=pointer]
+                      - generic:
+                        - generic:
+                          - generic: 00:00
+                      - generic [ref=f1e35]: 01:15
+                    - generic [ref=f1e36]:
+                      - generic:
+                        - generic [ref=f1e37]:
+                          - button "Mute" [ref=f1e38] [cursor=pointer]:
+                            - img [ref=f1e39]
+                          - slider "Volume (use up/down arrow keys to change)"
+                        - button "Settings" [ref=f1e41] [cursor=pointer]:
+                          - img [ref=f1e42]
+                          - generic:
+                            - generic: Settings
+                        - button "Picture-in-Picture" [ref=f1e44] [cursor=pointer]:
+                          - img [ref=f1e45]
+                          - generic:
+                            - generic: Picture-in-Picture
+                        - button "Fullscreen" [ref=f1e47] [cursor=pointer]:
+                          - img [ref=f1e48]
+                          - generic:
+                            - generic: Fullscreen
+                      - link "Watch on Vimeo" [ref=f1e50] [cursor=pointer]:
+                        - /url: https://vimeo.com/312036122?fl=pl&fe=vl
+                        - img [ref=f1e51]
+          - generic [ref=e58]:
+            - img "Sandy Lyle wearing Perfect Swing Path Board polo" [ref=e60]
+            - generic [ref=e61]:
+              - text: “
+              - paragraph [ref=e62]: One of the must-have tools of the trade.
+              - generic [ref=e63]: ”
+              - heading "Sandy Lyle" [level=4] [ref=e64]
+              - paragraph [ref=e65]: World Golf Hall of Famer
+              - paragraph [ref=e66]: Masters Champion • Open Championship Winner
+        - generic [ref=e67]:
+          - generic [ref=e70]:
+            - img "Mark Brooks wearing Perfect Swing Path Board polo" [ref=e72]
+            - text: “
+            - paragraph [ref=e73]: Paints a picture of a perfect swing path.
+            - generic [ref=e74]: ”
+            - heading "Mark Brooks" [level=4] [ref=e75]
+            - paragraph [ref=e76]: PGA Championship Winner
+            - paragraph [ref=e77]: Has used the board daily for 2+ years as his go-to swing tool
+          - generic [ref=e80]:
+            - img "Smylie Kaufman wearing Perfect Swing Path Board polo" [ref=e82]
+            - generic [ref=e83]:
+              - img [ref=e84]
+              - generic [ref=e86]: PGA Tour Approved
+            - text: “
+            - paragraph [ref=e87]: I bought one to improve my putting — the putting track is the real deal.
+            - generic [ref=e88]: ”
+            - heading "Smylie Kaufman" [level=4] [ref=e89]
+            - paragraph [ref=e90]: PGA Tour Member
+      - generic [ref=e93]:
+        - generic [ref=e97]: Ned Martin Photo
+        - generic [ref=e98]:
+          - generic [ref=e101]: Meet the Creator
+          - heading "Built by a PGA pro, not a factory" [level=2] [ref=e103]
+          - paragraph [ref=e105]: "Samuel Ned Martin isn't a product designer — he's a PGA Teaching Professional who spent decades on the lesson tee watching golfers struggle with the same problems. The Perfect Swing Path Board was born from that experience: a tool that lets every golfer see what he sees."
+          - generic [ref=e107]:
+            - generic [ref=e108]:
+              - paragraph [ref=e109]: Dixie Section
+              - paragraph [ref=e110]: Player of the Year
+            - generic [ref=e111]:
+              - paragraph [ref=e112]: 2× Alabama
+              - paragraph [ref=e113]: Player of the Year
+            - generic [ref=e114]:
+              - paragraph [ref=e115]: Nationwide Tour
+              - paragraph [ref=e116]: Conditional Card Holder
+            - generic [ref=e117]:
+              - paragraph [ref=e118]: PGA Member
+              - paragraph [ref=e119]: Teaching Professional
+          - blockquote [ref=e121]:
+            - generic [ref=e122]: “
+            - paragraph [ref=e123]: It is about loving your students. It is about helping others love the game and teaching.
+            - generic [ref=e124]: ”
+            - generic [ref=e125]: — Ned Martin, PGA
+      - generic [ref=e127]:
+        - generic [ref=e128]:
+          - generic [ref=e130]: See It in Action
+          - heading "Learn from the creator" [level=2] [ref=e131]
+          - paragraph [ref=e132]: Ned Martin walks you through every feature — from shot shaping to putting. Free video lessons included with your board.
+        - generic [ref=e133]:
+          - generic [ref=e135]:
+            - iframe [ref=e137]:
+              - generic [active] [ref=f2e1]:
+                - generic "YouTube Video Player" [ref=f2e3]
+                - generic [ref=f2e5]:
+                  - generic:
+                    - generic:
+                      - button "Play video" [ref=f2e10] [cursor=pointer]:
+                        - generic [ref=f2e13]:
+                          - img
+                      - button "Hide player controls" [ref=f2e14] [cursor=pointer]
+                      - generic [ref=f2e16]:
+                        - generic [ref=f2e21]:
+                          - generic [ref=f2e22]:
+                            - link "General Info" [ref=f2e23] [cursor=pointer]:
+                              - /url: https://www.youtube.com/watch?v=s82KZqn85vw
+                            - link "360 Virtual Tours for Business" [ref=f2e24] [cursor=pointer]:
+                              - /url: /channel/UC3pmayShCzgHmbG52Fej9jQ
+                              - generic [ref=f2e25]: 360 Virtual Tours for Business
+                          - generic [ref=f2e26]:
+                            - button [ref=f2e27] [cursor=pointer]
+                            - generic [ref=f2e29]:
+                              - generic: 360 Virtual Tours for Business
+                              - generic: 16 subscribers
+                        - generic [ref=f2e30]:
+                          - button "Share" [ref=f2e33] [cursor=pointer]:
+                            - generic [ref=f2e37]:
+                              - img
+                          - link "Watch on YouTube" [ref=f2e44] [cursor=pointer]:
+                            - /url: https://www.youtube.com/watch?v=s82KZqn85vw
+                            - generic [ref=f2e47]:
+                              - text: Watch on
+                              - img [ref=f2e49]:
+                                - generic [ref=f2e51]:
+                                  - img
+            - generic [ref=e138]:
+              - heading "Introduction" [level=4] [ref=e139]
+              - paragraph [ref=e140]: Shape your shots by following the path and club face angles.
+          - generic [ref=e142]:
+            - iframe [ref=e144]:
+              - generic [active] [ref=f3e1]:
+                - generic "YouTube Video Player" [ref=f3e3]
+                - generic [ref=f3e5]:
+                  - generic:
+                    - generic:
+                      - button "Play video" [ref=f3e10] [cursor=pointer]
+                      - button "Hide player controls" [ref=f3e12] [cursor=pointer]
+                      - generic [ref=f3e14]:
+                        - generic [ref=f3e19]:
+                          - generic [ref=f3e20]:
+                            - link "Ball Position" [ref=f3e21] [cursor=pointer]:
+                              - /url: https://www.youtube.com/watch?v=_itqHeRqE_s
+                            - link "360 Virtual Tours for Business" [ref=f3e22] [cursor=pointer]:
+                              - /url: /channel/UC3pmayShCzgHmbG52Fej9jQ
+                              - generic [ref=f3e23]: 360 Virtual Tours for Business
+                          - generic [ref=f3e24]:
+                            - button [ref=f3e25] [cursor=pointer]
+                            - generic [ref=f3e27]:
+                              - generic: 360 Virtual Tours for Business
+                              - generic: 16 subscribers
+                        - generic [ref=f3e28]:
+                          - button "Share" [ref=f3e31] [cursor=pointer]:
+                            - generic [ref=f3e35]:
+                              - img
+                          - link "Watch on YouTube" [ref=f3e42] [cursor=pointer]:
+                            - /url: https://www.youtube.com/watch?v=_itqHeRqE_s
+                            - generic [ref=f3e45]:
+                              - text: Watch on
+                              - img [ref=f3e47]:
+                                - generic [ref=f3e49]:
+                                  - img
+            - generic [ref=e145]:
+              - heading "Ball Position & Swing Path" [level=4] [ref=e146]
+              - paragraph [ref=e147]: Proper stance techniques used by professional golfers.
+          - generic [ref=e149]:
+            - iframe [ref=e151]:
+              - generic [active] [ref=f4e1]:
+                - generic "YouTube Video Player" [ref=f4e3]
+                - generic [ref=f4e5]:
+                  - generic:
+                    - generic:
+                      - button "Play video" [ref=f4e10] [cursor=pointer]:
+                        - generic [ref=f4e13]:
+                          - img
+                      - button "Hide player controls" [ref=f4e14] [cursor=pointer]
+                      - generic [ref=f4e16]:
+                        - generic [ref=f4e21]:
+                          - generic [ref=f4e22]:
+                            - link "Putting" [ref=f4e23] [cursor=pointer]:
+                              - /url: https://www.youtube.com/watch?v=G-Z0xpolOFc
+                            - link "360 Virtual Tours for Business" [ref=f4e24] [cursor=pointer]:
+                              - /url: /channel/UC3pmayShCzgHmbG52Fej9jQ
+                              - generic [ref=f4e25]: 360 Virtual Tours for Business
+                          - generic [ref=f4e26]:
+                            - button [ref=f4e27] [cursor=pointer]
+                            - generic [ref=f4e29]:
+                              - generic: 360 Virtual Tours for Business
+                              - generic: 16 subscribers
+                        - generic [ref=f4e30]:
+                          - button "Share" [ref=f4e33] [cursor=pointer]:
+                            - generic [ref=f4e37]:
+                              - img
+                          - link "Watch on YouTube" [ref=f4e44] [cursor=pointer]:
+                            - /url: https://www.youtube.com/watch?v=G-Z0xpolOFc
+                            - generic [ref=f4e47]:
+                              - text: Watch on
+                              - img [ref=f4e49]:
+                                - generic [ref=f4e51]:
+                                  - img
+            - generic [ref=e152]:
+              - heading "Putting Track Guide" [level=4] [ref=e153]
+              - paragraph [ref=e154]: Line up the putter face alignment and measure your stroke.
+      - generic [ref=e155]:
+        - generic [ref=e156]:
+          - generic [ref=e158]: Three Paths. Nine Flights.
+          - heading "Master every ball flight" [level=2] [ref=e159]
+          - paragraph [ref=e160]: The Perfect Swing Path Board maps the three fundamental swing paths — each producing three distinct ball flights. Step on, align, and see exactly where your club should travel.
+        - generic [ref=e161]:
+          - generic [ref=e163]:
+            - img [ref=e165]
+            - heading "Draw Path" [level=3] [ref=e167]
+            - paragraph [ref=e168]: "The inside-out swing path. Follow the blue arc to shape a powerful draw or diagnose a hook. Three flights: pull, draw, push-draw."
+            - generic [ref=e169]:
+              - generic [ref=e170]: Pull
+              - generic [ref=e171]: Draw
+              - generic [ref=e172]: Push-Draw
+          - generic [ref=e174]:
+            - img [ref=e176]
+            - heading "Straight Path" [level=3] [ref=e178]
+            - paragraph [ref=e179]: "The neutral swing path. Follow the green arc to groove a straight flight and pure contact. Three flights: pull-straight, straight, push-straight."
+            - generic [ref=e180]:
+              - generic [ref=e181]: Pull
+              - generic [ref=e182]: Straight
+              - generic [ref=e183]: Push
+          - generic [ref=e185]:
+            - img [ref=e187]
+            - heading "Fade Path" [level=3] [ref=e189]
+            - paragraph [ref=e190]: "The outside-in swing path. Follow the red arc to hit a controlled fade or fix a slice. Three flights: pull-fade, fade, push-fade."
+            - generic [ref=e191]:
+              - generic [ref=e192]: Pull-Fade
+              - generic [ref=e193]: Fade
+              - generic [ref=e194]: Push
+      - generic [ref=e197]:
+        - img "The Perfect Swing Path Board detail showing swing path arcs and stance positions" [ref=e200]
+        - generic [ref=e201]:
+          - generic [ref=e204]: Built on Science
+          - heading "The only board built on Trackman ball flight laws — face angle is 4× more important than path" [level=2] [ref=e206]
+          - paragraph [ref=e208]: Every arc, every alignment marker, and every stance position on The Perfect Swing Path Board is derived from the nine ball flight laws used by the world's top instructors and Trackman-certified coaches.
+          - generic [ref=e209]:
+            - generic [ref=e211]:
+              - img [ref=e213]
+              - generic [ref=e215]:
+                - heading "9 Ball Flights Mapped" [level=4] [ref=e216]
+                - paragraph [ref=e217]: Three swing paths × three face angles = nine possible ball flights. The board shows them all.
+            - generic [ref=e219]:
+              - img [ref=e221]
+              - generic [ref=e224]:
+                - heading "Stance & Ball Placement" [level=4] [ref=e225]
+                - paragraph [ref=e226]: Built-in foot position guides and ball placement markers for every club in your bag.
+            - generic [ref=e228]:
+              - img [ref=e230]
+              - generic [ref=e232]:
+                - heading "Instant Visual Feedback" [level=4] [ref=e233]
+                - paragraph [ref=e234]: Color-coded arcs give you immediate visual confirmation of your swing path — no tech required.
+            - generic [ref=e236]:
+              - img [ref=e238]
+              - generic [ref=e240]:
+                - heading "For Every Skill Level" [level=4] [ref=e241]
+                - paragraph [ref=e242]: From beginners learning their first draw to pros fine-tuning shot shape — one board serves all.
+          - generic [ref=e244]:
+            - generic [ref=e245]: 4×
+            - generic [ref=e246]:
+              - paragraph [ref=e247]: Face angle matters more than path
+              - paragraph [ref=e248]: Trackman data proves face angle is four times more influential on ball direction than swing path — that's why the board marks both.
+      - generic [ref=e251]:
+        - generic [ref=e255]: Putting Track Photo
+        - generic [ref=e256]:
+          - generic [ref=e259]: Two Tools in One
+          - heading "Dial in your putting — same board" [level=2] [ref=e261]
+          - paragraph [ref=e263]: Flip The Perfect Swing Path Board over and you have a precision putting track. Line up the Putter Face Alignment, follow the red arc, and measure your backstroke and follow-through in inches. One board. Full swing and putting.
+          - generic [ref=e264]:
+            - generic [ref=e266]:
+              - img [ref=e268]
+              - generic [ref=e270]:
+                - heading "Putter Face Alignment" [level=4] [ref=e271]
+                - paragraph [ref=e272]: Square your putter face at address using the built-in alignment guide — no guesswork.
+            - generic [ref=e274]:
+              - img [ref=e276]
+              - generic [ref=e278]:
+                - heading "Measured Stroke Length" [level=4] [ref=e279]
+                - paragraph [ref=e280]: Inch markings for backstroke and follow-through so you can build a repeatable, distance-controlled stroke.
+            - generic [ref=e282]:
+              - img [ref=e284]
+              - generic [ref=e287]:
+                - heading "Arc or Straight-Back" [level=4] [ref=e288]
+                - paragraph [ref=e289]: The red arc supports both putting methods — find the stroke that matches your game.
+      - generic [ref=e291]:
+        - generic [ref=e292]:
+          - generic [ref=e294]: Why The Perfect Swing Path Board?
+          - heading "Not all training aids are created equal" [level=2] [ref=e295]
+        - table [ref=e299]:
+          - rowgroup [ref=e300]:
+            - row "Feature Perfect Swing Path Board Alignment Sticks No Training Aid" [ref=e301]:
+              - columnheader "Feature" [ref=e302]
+              - columnheader "Perfect Swing Path Board" [ref=e303]: Perfect Swing Path Board
+              - columnheader "Alignment Sticks" [ref=e305]
+              - columnheader "No Training Aid" [ref=e306]
+          - rowgroup [ref=e307]:
+            - row "9 ball flights mapped ✓ ✗ ✗" [ref=e308]:
+              - cell "9 ball flights mapped" [ref=e309]
+              - cell "✓" [ref=e310]
+              - cell "✗" [ref=e311]
+              - cell "✗" [ref=e312]
+            - row "3 swing path arcs ✓ ✗ ✗" [ref=e313]:
+              - cell "3 swing path arcs" [ref=e314]
+              - cell "✓" [ref=e315]
+              - cell "✗" [ref=e316]
+              - cell "✗" [ref=e317]
+            - row "Face angle reference ✓ ✗ ✗" [ref=e318]:
+              - cell "Face angle reference" [ref=e319]
+              - cell "✓" [ref=e320]
+              - cell "✗" [ref=e321]
+              - cell "✗" [ref=e322]
+            - row "Ball position guides ✓ Partial ✗" [ref=e323]:
+              - cell "Ball position guides" [ref=e324]
+              - cell "✓" [ref=e325]
+              - cell "Partial" [ref=e326]
+              - cell "✗" [ref=e327]
+            - row "Putting track ✓ ✗ ✗" [ref=e328]:
+              - cell "Putting track" [ref=e329]
+              - cell "✓" [ref=e330]
+              - cell "✗" [ref=e331]
+              - cell "✗" [ref=e332]
+            - row "Based on Trackman data ✓ ✗ ✗" [ref=e333]:
+              - cell "Based on Trackman data" [ref=e334]
+              - cell "✓" [ref=e335]
+              - cell "✗" [ref=e336]
+              - cell "✗" [ref=e337]
+            - row "Free PGA pro consultation ✓ ✗ ✗" [ref=e338]:
+              - cell "Free PGA pro consultation" [ref=e339]
+              - cell "✓" [ref=e340]
+              - cell "✗" [ref=e341]
+              - cell "✗" [ref=e342]
+      - generic [ref=e344]:
+        - generic [ref=e345]:
+          - generic [ref=e347]: Questions?
+          - heading "Frequently asked" [level=2] [ref=e348]
+        - region [ref=e349]:
+          - heading "What skill level is the board for?" [level=3] [ref=e352]:
+            - button "What skill level is the board for?" [ref=e353] [cursor=pointer]:
+              - text: What skill level is the board for?
+              - img
+          - heading "How is this different from alignment sticks?" [level=3] [ref=e356]:
+            - button "How is this different from alignment sticks?" [ref=e357] [cursor=pointer]:
+              - text: How is this different from alignment sticks?
+              - img
+          - heading "Can I use it for putting too?" [level=3] [ref=e360]:
+            - button "Can I use it for putting too?" [ref=e361] [cursor=pointer]:
+              - text: Can I use it for putting too?
+              - img
+          - heading "What does \"based on Trackman ball flight laws\" mean?" [level=3] [ref=e364]:
+            - button "What does \"based on Trackman ball flight laws\" mean?" [ref=e365] [cursor=pointer]:
+              - text: What does "based on Trackman ball flight laws" mean?
+              - img
+          - heading "What's in the box?" [level=3] [ref=e368]:
+            - button "What's in the box?" [ref=e369] [cursor=pointer]:
+              - text: What's in the box?
+              - img
+          - heading "Do you ship internationally?" [level=3] [ref=e372]:
+            - button "Do you ship internationally?" [ref=e373] [cursor=pointer]:
+              - text: Do you ship internationally?
+              - img
+      - generic [ref=e376]:
+        - heading "Ready to take control of your ball flight?" [level=2] [ref=e377]
+        - paragraph [ref=e378]: Your swing's roadmap, right at your feet. Free personal consultation with PGA pro Ned Martin included with every board.
+        - generic [ref=e380]:
+          - img [ref=e382]
+          - generic [ref=e384]:
+            - text: Free with every board
+            - paragraph [ref=e385]: Personal consultation with Ned Martin, PGA
+            - paragraph [ref=e386]: A one-on-one phone session to walk you through setup and answer any questions about your swing.
+        - link "Get Your Board — $69.99 $49.99" [ref=e387] [cursor=pointer]:
+          - /url: "#"
+          - text: Get Your Board —
+          - generic [ref=e388]: $69.99
+          - text: $49.99
+          - img [ref=e389]
+        - generic [ref=e391]:
+          - img [ref=e392]
+          - generic [ref=e394]: Satisfaction Guaranteed • Free Shipping • PGA Pro Support
+    - contentinfo [ref=e396]:
+      - generic [ref=e399]:
+        - generic [ref=e400]:
+          - link "THE PERFECT SWING PATH BOARD" [ref=e401] [cursor=pointer]:
+            - /url: "#"
+            - generic [ref=e405]:
+              - text: THE PERFECT
+              - text: SWING PATH BOARD
+          - paragraph [ref=e406]: See the path. Shape the shot. The premier training board for better golf, built on the science of ball flight.
+          - generic [ref=e407]:
+            - generic [ref=e408]: "#PerfectSwingPath"
+            - generic [ref=e409]: "#TheSwingPathBoard"
+            - generic [ref=e410]: "#9Flights"
+        - generic [ref=e411]:
+          - generic [ref=e412]:
+            - heading "Navigate" [level=5] [ref=e413]
+            - list [ref=e414]:
+              - listitem [ref=e415]:
+                - link "The Board" [ref=e416] [cursor=pointer]:
+                  - /url: "#board"
+              - listitem [ref=e417]:
+                - link "How It Works" [ref=e418] [cursor=pointer]:
+                  - /url: "#how-it-works"
+              - listitem [ref=e419]:
+                - link "The Science" [ref=e420] [cursor=pointer]:
+                  - /url: "#science"
+              - listitem [ref=e421]:
+                - link "The Pros" [ref=e422] [cursor=pointer]:
+                  - /url: "#pros"
+              - listitem [ref=e423]:
+                - link "Shop" [ref=e424] [cursor=pointer]:
+                  - /url: "#"
+          - generic [ref=e425]:
+            - heading "Connect" [level=5] [ref=e426]
+            - list [ref=e427]:
+              - listitem [ref=e428]:
+                - link "Contact" [ref=e429] [cursor=pointer]:
+                  - /url: "#"
+              - listitem [ref=e430]:
+                - link "Instagram" [ref=e431] [cursor=pointer]:
+                  - /url: "#"
+              - listitem [ref=e432]:
+                - link "YouTube" [ref=e433] [cursor=pointer]:
+                  - /url: "#"
+      - generic [ref=e434]:
+        - paragraph [ref=e435]: © 2026 The Perfect Swing Path Board. All rights reserved.
+        - generic [ref=e436]:
+          - link "Privacy" [ref=e437] [cursor=pointer]:
+            - /url: "#"
+          - link "Terms" [ref=e438] [cursor=pointer]:
+            - /url: "#"
+  - button "Open Next.js Dev Tools" [ref=e444] [cursor=pointer]:
+    - img [ref=e445]
+  - alert [ref=e448]
