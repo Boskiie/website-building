@@ -3,3 +3,5 @@ screenshots/
 archive/
 .env
 .DS_Store
+.next/
+.superpowers/
