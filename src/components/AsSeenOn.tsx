@@ -14,7 +14,8 @@ export default function AsSeenOn() {
             alt="Golf Channel"
             width={180}
             height={64}
-            className="h-12 md:h-16 w-auto opacity-60 hover:opacity-90 transition-opacity brightness-0 invert"
+            className="h-12 md:h-16 opacity-60 hover:opacity-90 transition-opacity brightness-0 invert"
+            style={{ width: "auto" }}
           />
         </div>
       </RevealOnScroll>

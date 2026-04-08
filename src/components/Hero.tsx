@@ -13,7 +13,8 @@ export default function Hero() {
             alt="Golf Channel"
             width={48}
             height={16}
-            className="h-4 w-auto inline-block"
+            className="h-4 inline-block"
+            style={{ width: "auto" }}
           />
         </span>
       </RevealOnScroll>
