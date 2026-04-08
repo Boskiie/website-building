@@ -1,0 +1,4 @@
+{"type":"server-started","port":51043,"host":"127.0.0.1","url_host":"localhost","url":"http://localhost:51043","screen_dir":"/Users/katluu/Downloads/Website building/.superpowers/brainstorm/84868-1775367093/content","state_dir":"/Users/katluu/Downloads/Website building/.superpowers/brainstorm/84868-1775367093/state"}
+{"type":"screen-added","file":"/Users/katluu/Downloads/Website building/.superpowers/brainstorm/84868-1775367093/content/component-architecture.html"}
+{"type":"screen-added","file":"/Users/katluu/Downloads/Website building/.superpowers/brainstorm/84868-1775367093/content/build-phases.html"}
+{"type":"server-stopped","reason":"idle timeout"}

@@ -1,0 +1,88 @@
+<h2>Component Architecture</h2>
+<p class="subtitle">How the monolithic index.html breaks into ~25 React components</p>
+
+<div class="section">
+  <h3>Page Structure</h3>
+  <div class="mockup">
+    <div class="mockup-header">src/app/layout.tsx → Root Layout (Server Component)</div>
+    <div class="mockup-body" style="font-family: monospace; font-size: 13px; line-height: 1.8; padding: 20px;">
+      <div style="color: #94A3B8;">── Fonts (Cormorant Garamond + DM Sans via next/font)</div>
+      <div style="color: #94A3B8;">── Metadata (title, description, OG tags)</div>
+      <div style="color: #94A3B8;">── Background (navy + noise texture + gradient orbs)</div>
+      <div style="color: #94A3B8;">── {children}</div>
+    </div>
+  </div>
+
+  <div class="mockup" style="margin-top: 16px;">
+    <div class="mockup-header">src/app/page.tsx → Home Page (Server Component)</div>
+    <div class="mockup-body" style="font-family: monospace; font-size: 13px; line-height: 2; padding: 20px;">
+      <div style="color: #C9A84C;">⬛ Navigation</div>
+      <div style="color: #1A7A4A;">⬛ Hero</div>
+      <div style="color: #94A3B8;">⬛ AsSeenOn</div>
+      <div style="color: #E63946; font-size: 11px;">── AccentBar ──</div>
+      <div style="color: #C9A84C;">⬛ ProEndorsements</div>
+      <div style="color: #475569; font-size: 11px;">── SectionDivider ──</div>
+      <div style="color: #94A3B8;">⬛ FounderStory</div>
+      <div style="color: #2F6EBA;">⬛ VideoLibrary</div>
+      <div style="color: #1A7A4A;">⬛ ThreePaths</div>
+      <div style="color: #C9A84C;">⬛ ProductFeatures</div>
+      <div style="color: #94A3B8;">⬛ PuttingTrack</div>
+      <div style="color: #E63946;">⬛ ComparisonTable</div>
+      <div style="color: #2F6EBA;">⬛ FAQ</div>
+      <div style="color: #1A7A4A;">⬛ FinalCTA</div>
+      <div style="color: #E63946; font-size: 11px;">── AccentBar ──</div>
+      <div style="color: #475569;">⬛ Footer</div>
+      <div style="color: #C9A84C;">⬛ StickyMobileBuy</div>
+    </div>
+  </div>
+</div>
+
+<div class="section">
+  <h3>Server vs. Client Components</h3>
+  <p>Next.js renders components on the server by default (faster, better SEO). We only mark components as client-side when they need browser interactivity:</p>
+
+  <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 16px; margin-top: 12px;">
+    <div style="background: rgba(26,122,74,0.15); border: 1px solid rgba(26,122,74,0.3); border-radius: 8px; padding: 16px;">
+      <div style="font-weight: 600; color: #1A7A4A; margin-bottom: 8px;">⚡ Server Components (13)</div>
+      <div style="font-size: 13px; line-height: 1.8; color: #94A3B8;">
+        Hero, AsSeenOn, AccentBar,<br>
+        ProEndorsements, FounderStory,<br>
+        VideoLibrary, ThreePaths,<br>
+        ProductFeatures, PuttingTrack,<br>
+        ComparisonTable, FinalCTA,<br>
+        Footer, SectionDivider
+      </div>
+    </div>
+    <div style="background: rgba(201,168,76,0.15); border: 1px solid rgba(201,168,76,0.3); border-radius: 8px; padding: 16px;">
+      <div style="font-weight: 600; color: #C9A84C; margin-bottom: 8px;">🖱️ Client Components (4)</div>
+      <div style="font-size: 13px; line-height: 1.8; color: #94A3B8;">
+        Navigation <span style="color:#475569">(mobile menu toggle)</span><br>
+        FAQ <span style="color:#475569">(accordion open/close)</span><br>
+        RevealOnScroll <span style="color:#475569">(Framer Motion)</span><br>
+        StickyMobileBuy <span style="color:#475569">(scroll visibility)</span>
+      </div>
+    </div>
+  </div>
+</div>
+
+<div class="section">
+  <h3>Shared Utilities</h3>
+  <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 12px;">
+    <div style="background: rgba(255,255,255,0.05); border-radius: 8px; padding: 12px;">
+      <div style="font-weight: 600; font-size: 14px;">RevealOnScroll</div>
+      <div style="font-size: 12px; color: #94A3B8;">Wraps any section for scroll-triggered fade-in. Replaces IntersectionObserver JS.</div>
+    </div>
+    <div style="background: rgba(255,255,255,0.05); border-radius: 8px; padding: 12px;">
+      <div style="font-weight: 600; font-size: 14px;">SectionLabel</div>
+      <div style="font-size: 12px; color: #94A3B8;">Uppercase label with animated extending line. Used in 10+ sections.</div>
+    </div>
+    <div style="background: rgba(255,255,255,0.05); border-radius: 8px; padding: 12px;">
+      <div style="font-weight: 600; font-size: 14px;">FeatureIcon</div>
+      <div style="font-size: 12px; color: #94A3B8;">Circular icon with colored ring border. Used in features + putting sections.</div>
+    </div>
+    <div style="background: rgba(255,255,255,0.05); border-radius: 8px; padding: 12px;">
+      <div style="font-weight: 600; font-size: 14px;">LogoMark</div>
+      <div style="font-size: 12px; color: #94A3B8;">Gold crosshair CSS logo. Used in nav + footer.</div>
+    </div>
+  </div>
+</div>

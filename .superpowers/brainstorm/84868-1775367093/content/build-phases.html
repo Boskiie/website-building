@@ -1,0 +1,123 @@
+<h2>Build Plan Overview</h2>
+<p class="subtitle">4 phases, ~25 components, from setup to verified rebuild</p>
+
+<div class="section">
+  <h3>Phase 0 — Project Setup</h3>
+  <div style="background: rgba(26,122,74,0.1); border-left: 3px solid #1A7A4A; padding: 16px; border-radius: 0 8px 8px 0; margin-bottom: 16px;">
+    <div style="font-size: 13px; line-height: 1.8; color: #94A3B8;">
+      <div>1. Initialize Next.js 16 with TypeScript + Tailwind v4 + ESLint + App Router</div>
+      <div>2. Install shadcn/ui (New York style, slate base, CSS variables)</div>
+      <div>3. Install Framer Motion</div>
+      <div>4. Copy <code>assets/</code> → <code>public/assets/</code></div>
+      <div>5. Configure brand colors as CSS custom properties + Tailwind theme</div>
+      <div>6. Set up Google Fonts via <code>next/font/google</code></div>
+      <div>7. Verify default page loads at localhost:3000</div>
+    </div>
+    <div style="margin-top: 12px; font-size: 12px; color: #C9A84C;">⏸ Pause here — confirm setup before building components</div>
+  </div>
+
+  <h3>Phase 1 — Foundation (Sections 1-6)</h3>
+  <div style="display: grid; grid-template-columns: repeat(3, 1fr); gap: 8px; margin-bottom: 16px;">
+    <div style="background: rgba(255,255,255,0.05); padding: 12px; border-radius: 8px; text-align: center;">
+      <div style="font-size: 13px; font-weight: 600;">Root Layout</div>
+      <div style="font-size: 11px; color: #94A3B8;">fonts, noise, orbs</div>
+    </div>
+    <div style="background: rgba(255,255,255,0.05); padding: 12px; border-radius: 8px; text-align: center;">
+      <div style="font-size: 13px; font-weight: 600;">Navigation</div>
+      <div style="font-size: 11px; color: #C9A84C;">client component</div>
+    </div>
+    <div style="background: rgba(255,255,255,0.05); padding: 12px; border-radius: 8px; text-align: center;">
+      <div style="font-size: 13px; font-weight: 600;">Hero</div>
+      <div style="font-size: 11px; color: #94A3B8;">headline + CTAs</div>
+    </div>
+    <div style="background: rgba(255,255,255,0.05); padding: 12px; border-radius: 8px; text-align: center;">
+      <div style="font-size: 13px; font-weight: 600;">AsSeenOn</div>
+      <div style="font-size: 11px; color: #94A3B8;">Golf Channel</div>
+    </div>
+    <div style="background: rgba(255,255,255,0.05); padding: 12px; border-radius: 8px; text-align: center;">
+      <div style="font-size: 13px; font-weight: 600;">AccentBar</div>
+      <div style="font-size: 11px; color: #94A3B8;">animated stripe</div>
+    </div>
+    <div style="background: rgba(255,255,255,0.05); padding: 12px; border-radius: 8px; text-align: center;">
+      <div style="font-size: 13px; font-weight: 600;">ProEndorsements</div>
+      <div style="font-size: 11px; color: #94A3B8;">3 pros + video</div>
+    </div>
+  </div>
+  <div style="font-size: 12px; color: #1A7A4A;">📸 Screenshot comparison #1 after this batch</div>
+
+  <h3 style="margin-top: 20px;">Phase 2 — Content Sections (Sections 7-12)</h3>
+  <div style="display: grid; grid-template-columns: repeat(3, 1fr); gap: 8px; margin-bottom: 16px;">
+    <div style="background: rgba(255,255,255,0.05); padding: 12px; border-radius: 8px; text-align: center;">
+      <div style="font-size: 13px; font-weight: 600;">SectionDivider</div>
+      <div style="font-size: 11px; color: #94A3B8;">gradient line</div>
+    </div>
+    <div style="background: rgba(255,255,255,0.05); padding: 12px; border-radius: 8px; text-align: center;">
+      <div style="font-size: 13px; font-weight: 600;">FounderStory</div>
+      <div style="font-size: 11px; color: #94A3B8;">Ned Martin bio</div>
+    </div>
+    <div style="background: rgba(255,255,255,0.05); padding: 12px; border-radius: 8px; text-align: center;">
+      <div style="font-size: 13px; font-weight: 600;">VideoLibrary</div>
+      <div style="font-size: 11px; color: #94A3B8;">3 YouTube embeds</div>
+    </div>
+    <div style="background: rgba(255,255,255,0.05); padding: 12px; border-radius: 8px; text-align: center;">
+      <div style="font-size: 13px; font-weight: 600;">ThreePaths</div>
+      <div style="font-size: 11px; color: #94A3B8;">draw/straight/fade</div>
+    </div>
+    <div style="background: rgba(255,255,255,0.05); padding: 12px; border-radius: 8px; text-align: center;">
+      <div style="font-size: 13px; font-weight: 600;">ProductFeatures</div>
+      <div style="font-size: 11px; color: #94A3B8;">4 features + 4× stat</div>
+    </div>
+    <div style="background: rgba(255,255,255,0.05); padding: 12px; border-radius: 8px; text-align: center;">
+      <div style="font-size: 13px; font-weight: 600;">PuttingTrack</div>
+      <div style="font-size: 11px; color: #94A3B8;">reverse layout</div>
+    </div>
+  </div>
+  <div style="font-size: 12px; color: #1A7A4A;">📸 Screenshot comparison #2 after this batch</div>
+
+  <h3 style="margin-top: 20px;">Phase 3 — Conversion & Polish (Sections 13-17)</h3>
+  <div style="display: grid; grid-template-columns: repeat(3, 1fr); gap: 8px; margin-bottom: 16px;">
+    <div style="background: rgba(255,255,255,0.05); padding: 12px; border-radius: 8px; text-align: center;">
+      <div style="font-size: 13px; font-weight: 600;">ComparisonTable</div>
+      <div style="font-size: 11px; color: #94A3B8;">3-column table</div>
+    </div>
+    <div style="background: rgba(255,255,255,0.05); padding: 12px; border-radius: 8px; text-align: center;">
+      <div style="font-size: 13px; font-weight: 600;">FAQ</div>
+      <div style="font-size: 11px; color: #C9A84C;">client: accordion</div>
+    </div>
+    <div style="background: rgba(255,255,255,0.05); padding: 12px; border-radius: 8px; text-align: center;">
+      <div style="font-size: 13px; font-weight: 600;">FinalCTA</div>
+      <div style="font-size: 11px; color: #94A3B8;">closing sell</div>
+    </div>
+    <div style="background: rgba(255,255,255,0.05); padding: 12px; border-radius: 8px; text-align: center;">
+      <div style="font-size: 13px; font-weight: 600;">Footer</div>
+      <div style="font-size: 11px; color: #94A3B8;">links + copyright</div>
+    </div>
+    <div style="background: rgba(255,255,255,0.05); padding: 12px; border-radius: 8px; text-align: center;">
+      <div style="font-size: 13px; font-weight: 600;">StickyMobileBuy</div>
+      <div style="font-size: 11px; color: #C9A84C;">client: mobile only</div>
+    </div>
+    <div style="background: rgba(255,255,255,0.05); padding: 12px; border-radius: 8px; text-align: center;">
+      <div style="font-size: 13px; font-weight: 600;">RevealOnScroll</div>
+      <div style="font-size: 11px; color: #C9A84C;">wrap all sections</div>
+    </div>
+  </div>
+  <div style="font-size: 12px; color: #1A7A4A;">📸 Screenshot comparison #3 after this batch</div>
+
+  <h3 style="margin-top: 20px;">Phase 4 — Verification</h3>
+  <div style="background: rgba(201,168,76,0.1); border-left: 3px solid #C9A84C; padding: 16px; border-radius: 0 8px 8px 0;">
+    <div style="font-size: 13px; line-height: 2; color: #94A3B8;">
+      <div>✓ All 4 video embeds load (1 Vimeo + 3 YouTube)</div>
+      <div>✓ All 5 images render correctly</div>
+      <div>✓ Responsive at 375px, 768px, 1280px</div>
+      <div>✓ Nav scroll-to-section links work</div>
+      <div>✓ Mobile menu opens/closes</div>
+      <div>✓ FAQ accordion works</div>
+      <div>✓ Scroll reveal animations trigger</div>
+      <div>✓ Sticky mobile buy button (mobile only)</div>
+      <div>✓ All hover/focus states</div>
+      <div>✓ Brand colors match exactly</div>
+      <div>✓ <code>npm run build</code> passes clean</div>
+      <div>✓ 2 full comparison rounds minimum</div>
+    </div>
+  </div>
+</div>

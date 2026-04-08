@@ -1,10 +1,12 @@
-@AGENTS.md  <!-- optional: keep subagent rules separate and clean -->
+# AGENTS.md  <!-- optional: keep subagent rules separate and clean -->
 
-# Project Overview
+## Project Overview
+
 This is a modern **frontend application** built with Next.js 16.  
 Primary focus: fast, accessible, beautiful UI/UX with excellent developer experience.
 
 ## Architecture
+
 - **Framework**: Next.js 16 (App Router + React 19 Server Components by default)
 - **Language**: TypeScript (strict mode enabled)
 - **Styling**: Tailwind CSS v4 + shadcn/ui (or your component library)
@@ -19,6 +21,7 @@ Primary focus: fast, accessible, beautiful UI/UX with excellent developer experi
   - `types/` → shared TypeScript definitions
 
 ## Key Commands
+
 - Dev server: `npm run dev`
 - Build for production: `npm run build`
 - Type check: `npm run type-check`
@@ -27,6 +30,7 @@ Primary focus: fast, accessible, beautiful UI/UX with excellent developer experi
 - Preview build: `npm run build && npm run preview`
 
 ## Code Standards
+
 - Strict TypeScript (no `any`, `tsconfig` strict = true)
 - Server Components by default; mark `'use client'` only when needed
 - Functional components + hooks only (no class components)
@@ -37,6 +41,7 @@ Primary focus: fast, accessible, beautiful UI/UX with excellent developer experi
 - Accessibility: always include proper ARIA labels, focus management, and semantic HTML
 
 ## Rules (Claude self-updates these automatically)
+
 - Always prefer Server Components and Server Actions over client-side fetching unless interactivity is required.
 - Write failing tests **first** (red → green → refactor) for any new component or logic.
 - After any edit: automatically run lint + type-check + tests via hooks.
