@@ -8,6 +8,12 @@ import FounderStory from "@/components/FounderStory";
 import VideoLibrary from "@/components/VideoLibrary";
 import ThreePaths from "@/components/ThreePaths";
 import ProductFeatures from "@/components/ProductFeatures";
+import PuttingTrack from "@/components/PuttingTrack";
+import ComparisonTable from "@/components/ComparisonTable";
+import FAQ from "@/components/FAQ";
+import FinalCTA from "@/components/FinalCTA";
+import Footer from "@/components/Footer";
+import StickyMobileBuy from "@/components/StickyMobileBuy";
 
 export default function Home() {
   return (
@@ -25,7 +31,17 @@ export default function Home() {
         <ThreePaths />
         <SectionDivider />
         <ProductFeatures />
+        <SectionDivider />
+        <PuttingTrack />
+        <SectionDivider />
+        <ComparisonTable />
+        <SectionDivider />
+        <FAQ />
+        <FinalCTA />
       </main>
+      <AccentBar />
+      <Footer />
+      <StickyMobileBuy />
     </>
   );
 }
