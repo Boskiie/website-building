@@ -1,7 +1,19 @@
+import Navigation from "@/components/Navigation";
+import Hero from "@/components/Hero";
+import AsSeenOn from "@/components/AsSeenOn";
+import AccentBar from "@/components/AccentBar";
+import ProEndorsements from "@/components/ProEndorsements";
+
 export default function Home() {
   return (
-    <main className="flex min-h-screen items-center justify-center">
-      <p className="text-xl">Next.js is working!</p>
-    </main>
+    <>
+      <Navigation />
+      <main>
+        <Hero />
+        <AsSeenOn />
+        <AccentBar />
+        <ProEndorsements />
+      </main>
+    </>
   );
 }
