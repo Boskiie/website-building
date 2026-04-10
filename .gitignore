@@ -5,3 +5,6 @@ archive/
 .DS_Store
 .next/
 .superpowers/
+_review-before-delete/
+.playwright-mcp/
+*.png

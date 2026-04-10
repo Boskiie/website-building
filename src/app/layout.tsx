@@ -27,12 +27,12 @@ export default function RootLayout({
   children,
 }: Readonly<{ children: React.ReactNode }>) {
   return (
-    <html lang="en" className="scroll-smooth">
+    <html lang="en" className="scroll-smooth bg-sp-navy">
       <body
         className={`${cormorant.variable} ${dmSans.variable} bg-sp-navy font-body text-sp-white antialiased overflow-x-hidden min-h-screen bg-noise relative`}
       >
         {/* Gradient orbs — painterly atmospheric background */}
-        <div className="pointer-events-none fixed inset-0 overflow-hidden z-0">
+        <div className="pointer-events-none absolute inset-0 overflow-hidden z-0">
           <div className="gradient-orb orb-1 absolute rounded-full blur-[140px] opacity-15" />
           <div className="gradient-orb orb-2 absolute rounded-full blur-[140px]" />
           <div className="gradient-orb orb-3 absolute rounded-full blur-[140px]" />
